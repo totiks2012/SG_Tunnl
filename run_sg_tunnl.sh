@@ -1,8 +1,8 @@
 #!/bin/bash
 
 # --- НАСТРОЙКИ TELEGRAM ---
-TG_TOKEN="8517370939:AAFkBsrCN-9PUdzmqv6OC9rshYDyoHLzqCc"
-TG_CHAT_ID="321136821"
+TG_TOKEN="token"
+TG_CHAT_ID="id"
 
 PORT=8080
 BINARY="./tunnl"
